@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **This repository is no longer updated.** Its material has moved, rewritten and expanded, to
+> **[Python for Science and Sediment](https://fluidseddynamics.github.io/getting-started-with-python/)**
+> ([repository](https://github.com/FluidSedDynamics/getting-started-with-python)): setup with uv and VS Code,
+> Jupyter notebooks, NumPy, plotting, pandas, SciPy, figures for papers, a New River flood case study, and Git.
+> Please start there. This repository will be archived.
+
 # Getting going with Python and Jupyter notebooks
 
 ## Scientific python
